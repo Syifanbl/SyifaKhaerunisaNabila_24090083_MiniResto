@@ -1,0 +1,115 @@
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+background: linear-gradient(135deg, #fff8ef, #ffe7cc);
+color: #333;
+}
+
+
+header {
+background-color: #ffcc80;
+text-align: center;
+padding: 20px;
+color: #925211;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+main {
+max-width: 1000px;
+margin: 20px auto;
+padding: 0 20px;
+}
+
+
+.form-section {
+background: #fff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+margin-bottom: 30px;
+}
+
+
+.form-section h2 {
+color: #b85c00;
+}
+
+
+#menuForm input {
+display: block;
+width: 100%;
+padding: 10px;
+margin-bottom: 10px;
+border-radius: 8px;
+border: 1px solid #ccc;
+font-size: 15px;
+}
+
+
+#menuForm button {
+background: linear-gradient(90deg, #ff9800, #ffb74d);
+color: white;
+font-weight: bold;
+border: none;
+border-radius: 8px;
+padding: 10px;
+width: 100%;
+cursor: pointer;
+transition: 0.3s;
+}
+
+
+#menuForm button:hover {
+background: linear-gradient(90deg, #ffa726, #f1ab3a);
+}
+
+
+.menu-section h2 {
+margin-bottom: 16px;
+}
+.card {
+  background: #1c1c1c;
+  color: #f8f8f8;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card-content {
+  padding: 16px;
+}
+.price {
+  color: gold;
+  font-weight: bold;
+}
+.menu-gallery {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.menu-gallery img {
+  width: 220px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
